@@ -1,3 +1,6 @@
+**Silent Failures**  
+by Anuj Gupta
+
 # KitNET trains on one row more than the window you ask for
 
 Two rows decide whether the published detector looks like a working detector or like noise. Neither the paper nor the released code pins which two.
